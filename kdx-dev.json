@@ -1,12 +1,12 @@
 {
-    "version": "2027.2.0-dev-src-d6c290223a61",
+    "version": "2027.2.0-dev-src-e738f5fd3f68",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kodexa-ai/kdx-cli-releases/releases/download/v2027.2.0-dev-src-d6c290223a61/kdx-dev_2027.2.0-dev-src-d6c290223a61_windows_x86_64.zip",
+            "url": "https://github.com/kodexa-ai/kdx-cli-releases/releases/download/v2027.2.0-dev-src-e738f5fd3f68/kdx-dev_2027.2.0-dev-src-e738f5fd3f68_windows_x86_64.zip",
             "bin": [
                 "kdx-dev.exe"
             ],
-            "hash": "f60cc3b8623ec67b52f4ba8b2a7fc0cf5ba6c2551f8001018d34d1dc937ad8e4"
+            "hash": "ca116e1c8f7d8df1085075e7155b99891d63f719444bddf269663246585a2580"
         }
     },
     "homepage": "https://www.kodexa.com",
